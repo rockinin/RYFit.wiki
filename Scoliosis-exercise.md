@@ -103,6 +103,7 @@ Note: The body needs to work hard to maintain balance
 What exercise can't be done for scoliosis?
 When retraining scoliosis, avoid some squeezing exercises (for example: back barbell squat), because doing so will greatly increase the pressure between the spine.
 
-When training, you must choose the appropriate stretching and training methods according to your personal injury situation, and regularly review the content of the training plan, otherwise it will easily worsen the injury. The process must be gradual and patient. It is recommended to be carried out under the guidance of a [健身教練](https://www.rickyyufitness.com/)
+When training, you must choose the appropriate stretching and training methods according to your personal injury situation, and regularly review the content of the training plan, otherwise it will easily worsen the injury. The process must be gradual and patient. It is recommended to be carried out under the guidance of a [健身教練](https://www.rickyyufitness.com/)personal trainer.
+
 
 [私人教練](https://www.rickyyufitness.com/私人教練香港/) ｜[港島健身室](https://www.rickyyufitness.com/北角健身室/) ｜[健身中心](https://www.rickyyufitness.com/健身中心香港/)｜ [健身房](https://www.rickyyufitness.com/健身房香港/)｜ [健身室](https://www.rickyyufitness.com/健身課程/健身室租用/) ｜[減肚腩](https://www.rickyyufitness.com/減肥減肚腩/) ｜[ 胸肌訓練](https://www.rickyyufitness.com/胸肌訓練/) ｜[減大腿](https://www.rickyyufitness.com/減肥-減大腿/)｜[增肌](https://www.rickyyufitness.com/專項增肌練大隻/) 
